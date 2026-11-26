@@ -1,6 +1,6 @@
 import 'dart:io';
 import 'audio_player_state.dart';
-import 'package:flutter/cupertino.dart';
+import 'package:flutter/foundation.dart';
 import 'package:video_player/video_player.dart';
 import '../../presentation/enums/media_type.dart';
 import 'package:cloud_firestore/cloud_firestore.dart';

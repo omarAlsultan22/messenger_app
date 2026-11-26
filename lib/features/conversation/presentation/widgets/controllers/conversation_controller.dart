@@ -1,7 +1,7 @@
-import 'package:test_app/features/conversation/constants/conversation_texts.dart';
-import '../../../data/models/conversation_model.dart';
+import 'package:material_ui/material_ui.dart';
 import '../../../data/models/message_group.dart';
-import 'package:flutter/material.dart';
+import '../../../data/models/conversation_model.dart';
+import 'package:test_app/features/conversation/constants/conversation_texts.dart';
 
 
 class ConversationController {

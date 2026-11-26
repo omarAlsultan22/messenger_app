@@ -1,6 +1,6 @@
 import '../../mixins/auth_mixin.dart';
-import 'package:flutter/material.dart';
 import '../../screens/sign_up_screen.dart';
+import 'package:material_ui/material_ui.dart';
 import '../../screens/forget_password_screen.dart';
 import '../../../../../core/di/service _locator.dart';
 import '../../../../../core/constants/app_colors.dart';

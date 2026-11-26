@@ -1,5 +1,5 @@
 import 'conversation_model.dart';
-import 'package:flutter/cupertino.dart';
+import 'package:flutter/widgets.dart';
 
 
 class MessageGroup {

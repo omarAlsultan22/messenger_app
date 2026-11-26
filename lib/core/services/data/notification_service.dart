@@ -1,8 +1,8 @@
 import 'dart:async';
 import 'dart:convert';
 import 'navigation_service.dart';
-import 'package:flutter/material.dart';
 import '../../di/service _locator.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:firebase_core/firebase_core.dart';
 import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:firebase_messaging/firebase_messaging.dart';
@@ -145,7 +145,7 @@ class NotificationService implements INotificationService {
     final token = await _firebaseMessaging.getToken();
     debugPrint('FCM Token: $token');
 
-    if (token != null) {
+    if (token != null && token.isNotEmpty) {
       await _saveTokenToFirestore(token);
     }
 
@@ -153,7 +153,15 @@ class NotificationService implements INotificationService {
   }
 
   Future<void> _saveTokenToFirestore(String token) async {
+    final uid = _sessionService.currentUid;
+
+    if (uid.isEmpty) {
+      debugPrint('⚠️ No logged-in user — deferring FCM token save');
+      return;
+    }
+
     try {
+
       await _dataSource.updateDoc(
           collectionPath: 'users',
           data: {'fcmToken': token},

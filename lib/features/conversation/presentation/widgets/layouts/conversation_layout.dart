@@ -1,6 +1,6 @@
 import 'dart:io';
 import '../../enums/media_type.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import '../../../data/models/data_model.dart';
 import '../app_bar/conversation_app_bar.dart';
 import '../input/conversation_input_area.dart';

@@ -71,7 +71,7 @@ class MediaUploadService implements IMediaUploadService {
     try {
       final fileName = path.basename(file.path);
       final storageReference =
-      FirebaseStorage.instance.ref().child('$folderName/$fileName');
+      _storage.ref().child('$folderName/$fileName');
 
       final uploadTask = storageReference.putFile(file);
       final snapshot = await uploadTask;

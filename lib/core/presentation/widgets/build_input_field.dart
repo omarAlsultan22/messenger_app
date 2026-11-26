@@ -1,5 +1,5 @@
 import '../../themes/app_theme.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:test_app/core/constants/app_colors.dart';
 import 'package:test_app/core/constants/app_borders.dart';
 
@@ -46,7 +46,7 @@ class BuildInputField extends StatelessWidget {
         enabledBorder: OutlineInputBorder(
           borderRadius: BorderRadius.all(Radius.circular(borderRadius)),
           borderSide: BorderSide(
-            color: AppTheme.getAdaptiveColor(context),
+            color: AppTheme.getAdaptiveColor(context, firstColor: Colors.white),
           ),
         ),
         focusedBorder: const OutlineInputBorder(

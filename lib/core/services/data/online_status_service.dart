@@ -1,5 +1,5 @@
 import 'dart:async';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import '../domain/i_online_status_service.dart';
 import 'package:firebase_auth/firebase_auth.dart';
 import 'package:firebase_core/firebase_core.dart';
@@ -7,8 +7,8 @@ import 'package:cloud_firestore/cloud_firestore.dart';
 
 
 class OnlineStatusService implements IOnlineStatusService{
-  final FirebaseFirestore _firestore;
   final FirebaseAuth _auth;
+  final FirebaseFirestore _firestore;
   late StreamSubscription<User?> _authSubscription;
 
   static const _isOnline = 'isOnline';
@@ -113,7 +113,6 @@ class LifecycleEventHandler extends WidgetsBindingObserver {
         await detachCallBack();
         break;
       case AppLifecycleState.hidden:
-      // TODO: Handle this case.
         throw UnimplementedError();
     }
   }

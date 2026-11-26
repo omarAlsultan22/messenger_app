@@ -1,8 +1,8 @@
 import '../chats_list.dart';
 import '../stories_list.dart';
 import '../chat_app_bar.dart';
-import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
+import 'package:material_ui/material_ui.dart';
 import '../../../../../core/themes/theme_notifier.dart';
 import '../../../../../core/constants/app_paddings.dart';
 import '../../../../../core/data/models/last_message_model.dart';

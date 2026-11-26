@@ -8,7 +8,7 @@ import 'package:test_app/core/constants/app_colors.dart';
 import 'package:test_app/core/constants/app_spaces.dart';
 import '../../../../../shared/utils/input_validation.dart';
 import '../../../utils/validate/email_validation.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import '../../mixins/auth_mixin.dart';
 import '../build_app_icon.dart';
 

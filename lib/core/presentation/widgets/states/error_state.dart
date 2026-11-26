@@ -1,5 +1,5 @@
-import 'package:flutter/material.dart';
 import '../../../constants/app_spaces.dart';
+import 'package:material_ui/material_ui.dart';
 
 
 class ErrorStateWidget extends StatelessWidget {

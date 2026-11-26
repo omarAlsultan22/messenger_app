@@ -1,5 +1,5 @@
-import 'package:cloud_firestore/cloud_firestore.dart';
 import 'base/json_model.dart';
+import 'package:cloud_firestore/cloud_firestore.dart';
 
 
 class UserModel implements JsonModel {

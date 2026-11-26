@@ -10,8 +10,8 @@ import '../widgets/layouts/conversation_layout.dart';
 import '../../data/models/conversation_model.dart';
 import '../../../../core/di/service _locator.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
+import 'package:material_ui/material_ui.dart';
 import '../cubits/conversation_cubit.dart';
-import 'package:flutter/material.dart';
 
 
 class ConversationScreen extends StatelessWidget {

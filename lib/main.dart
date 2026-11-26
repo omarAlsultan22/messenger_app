@@ -1,8 +1,8 @@
 import 'app/my_app.dart';
 import 'package:bloc/bloc.dart';
-import 'package:flutter/material.dart';
 import 'core/config/bloc_observer.dart';
 import 'core/constants/app_colors.dart';
+import 'package:material_ui/material_ui.dart';
 import 'core/errors/mappers/error_handler.dart';
 import 'core/config/initialization_controller.dart';
 import 'core/presentation/widgets/build_snack_bar.dart';
@@ -18,6 +18,7 @@ void main() async {
   Bloc.observer = MyBlocObserver();
   setupServiceLocator();
   final initializationController = InitializationController();
+  final messengerKey = GlobalKey<ScaffoldMessengerState>();
 
   try {
     await initializationController.init();
@@ -35,6 +36,7 @@ void main() async {
     runApp(
         MaterialApp(
             debugShowCheckedModeBanner: false,
+            scaffoldMessengerKey: messengerKey,
             home: Builder(
               builder: (context) =>
                   Scaffold(
