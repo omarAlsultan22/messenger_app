@@ -2,7 +2,7 @@ import '../widgets/layouts/forget_password_layout.dart';
 import '../../../../core/di/service _locator.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import '../cubits/forget_password_cubit.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import '../states/auth_states.dart';
 
 
